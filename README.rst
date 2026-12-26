@@ -26,14 +26,13 @@ A quick example:
 
     >>> import textwrap
     >>> import unipatch
-    >>> patch = textwrap.dedent(
-    ...     """\
+    >>> patch = textwrap.dedent("""\
     ...     @@ -1,2 +1,3 @@
     ...      apples
     ...      bananas
     ...     +cherries
-    ...     """
-    ... )
+    ...     """)
+    ...
     >>> print(unipatch.apply_patch("apples\nbananas\n", patch))
     apples
     bananas
